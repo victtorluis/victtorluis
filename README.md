@@ -13,9 +13,9 @@ SQL · Python · Power BI · Tableau · Excel · BigQuery
 
 ## 🚀 Projetos em destaque
 
-- [RFM-Customer-Segmentation-SQL](https://github.com/victtorluis/RFM-Customer-Segmentation-SQL) — Segmentação RFM de clientes com BigQuery e SQL, classificando clientes por comportamento de compra para gerar clusters estratégicos voltados a marketing e retenção.
-- [layoffs-exploratory-analysis](https://github.com/victtorluis/layoffs-exploratory-analysis) — Análise exploratória (EDA) em MySQL sobre demissões globais (layoffs), com tendências temporais e rankings de impacto usando Window Functions e CTEs.
-- [sql-data-cleaning-layoffs](https://github.com/victtorluis/sql-data-cleaning-layoffs) — Limpeza e padronização completa, em MySQL, de um dataset global de demissões (layoffs), removendo duplicatas e tratando inconsistências para garantir dados íntegros nas análises.
+- [RFM-Customer-Segmentation-SQL](https://github.com/victtorluis/RFM-Customer-Segmentation-SQL): Segmentação RFM de clientes com BigQuery e SQL, classificando clientes por comportamento de compra para gerar clusters estratégicos voltados a marketing e retenção.
+- [layoffs-exploratory-analysis](https://github.com/victtorluis/layoffs-exploratory-analysis): Análise exploratória (EDA) em MySQL sobre demissões globais (layoffs), com tendências temporais e rankings de impacto usando Window Functions e CTEs.
+- [sql-data-cleaning-layoffs](https://github.com/victtorluis/sql-data-cleaning-layoffs): Limpeza e padronização completa, em MySQL, de um dataset global de demissões (layoffs), removendo duplicatas e tratando inconsistências para garantir dados íntegros nas análises.
 
 ## 🎯 Objetivo
 
